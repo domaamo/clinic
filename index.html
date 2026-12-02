@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smile Care Dental Clinic | عيادة سمايل كير لطب الأسنان</title>
+<meta name="description" content="Smile Care Dental Clinic - clean, calm and trustworthy dental care. عيادة سمايل كير لطب الأسنان">
+<!-- Google Fonts only external request, everything else works offline -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* ============ VARIABLES & RESET ============ */
+:root{
+  --white:#ffffff;
+  --bg:#f7fbfb;
+  --mint:#e6f7f5;
+  --mint2:#ccfbf1;
+  --teal:#0ea5a0;
+  --teal-dark:#0b7f7b;
+  --teal-light:#e0f2f1;
+  --navy:#0f2a44;
+  --muted:#5b7288;
+  --border:#e6eef3;
+  --radius:18px;
+  --radius-lg:26px;
+  --shadow:0 10px 30px rgba(15,42,68,.08);
+  --shadow-lg:0 18px 50px rgba(14,165,160,.15);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Cairo',system-ui,Tahoma,Arial,sans-serif;
+  background:var(--bg);color:var(--navy);line-height:1.8;
+  overflow-x:hidden;
+}
+img{max-width:100%}
+a{text-decoration:none;color:inherit}
+button{font-family:inherit;cursor:pointer}
+section{scroll-margin-top:90px;padding:60px 0}
+.container{width:92%;max-width:1120px;margin:0 auto}
+h1,h2,h3{line-height:1.35;font-weight:800}
+.section-tag{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--mint2);color:var(--teal-dark);
+  font-weight:700;font-size:.9rem;padding:6px 16px;border-radius:100px;margin-bottom:12px;
+}
+.section-title{font-size:1.7rem;margin-bottom:8px}
+.section-sub{color:var(--muted);max-width:620px;margin:0 auto 28px;font-size:1.02rem}
+.center{text-align:center}
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(28px);transition:.7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* ============ HEADER ============ */
+header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--border);
+}
+header.scrolled{box-shadow:0 6px 24px rgba(15,42,68,.08)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;height:70px;gap:12px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem}
+.logo-icon{
+  width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--teal),#22d3c5);color:#fff;box-shadow:var(--shadow);
+}
+.logo small{display:block;font-size:.72rem;font-weight:600;color:var(--muted);line-height:1}
+.nav-desktop{display:none;gap:22px;font-weight:600;font-size:.95rem}
+.nav-desktop a{color:var(--navy);opacity:.85}
+.nav-desktop a:hover{color:var(--teal)}
+.header-actions{display:flex;align-items:center;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:100px;padding:12px 24px;font-weight:800;border:0;font-size:.95rem;
+  transition:.25s;white-space:nowrap;
+}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:0 8px 20px rgba(14,165,160,.3)}
+.btn-primary:hover{background:var(--teal-dark);transform:translateY(-2px)}
+.btn-outline{background:#fff;border:2px solid var(--teal);color:var(--teal-dark)}
+.btn-outline:hover{background:var(--mint)}
+.btn-sm{padding:9px 18px;font-size:.88rem}
+.lang-btn{
+  border:2px solid var(--border);background:#fff;border-radius:100px;
+  padding:7px 16px;font-weight:800;color:var(--navy);
+}
+.lang-btn:hover{border-color:var(--teal);color:var(--teal-dark)}
+.hamburger{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--border);background:#fff;font-size:1.3rem}
+.mobile-menu{display:none;background:#fff;border-top:1px solid var(--border);padding:12px 4%}
+.mobile-menu.open{display:block}
+.mobile-menu a{display:block;padding:12px 10px;border-radius:12px;font-weight:700}
+.mobile-menu a:hover{background:var(--mint)}
+
+/* ============ HERO ============ */
+.hero{background:linear-gradient(180deg,#fff 0%,var(--mint) 55%,var(--bg) 100%);padding:36px 0 50px;position:relative;overflow:hidden}
+.hero-grid{display:grid;gap:28px;align-items:center}
+.hero-badge{background:#fff;border:1px solid var(--border);border-radius:100px;display:inline-flex;gap:8px;align-items:center;padding:7px 14px;font-size:.85rem;font-weight:700;color:var(--teal-dark);box-shadow:var(--shadow)}
+.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 5px rgba(34,197,94,.15)}
+.hero h1{font-size:2.15rem;margin:14px 0 10px}
+.hero h1 span{color:var(--teal);position:relative}
+.hero p.sub{color:var(--muted);font-size:1.08rem;margin-bottom:22px;max-width:520px}
+.hero-btns{display:flex;flex-direction:column;gap:12px}
+.hero-trust{display:flex;gap:16px;margin-top:20px;flex-wrap:wrap;font-size:.88rem;font-weight:700;color:var(--navy)}
+.hero-trust span{background:#fff;border:1px solid var(--border);padding:7px 14px;border-radius:100px}
+/* illustration */
+.hero-art{position:relative;background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);padding:24px;overflow:hidden;border:1px solid #fff}
+.blob{position:absolute;inset:auto -60px -60px auto;width:260px;height:260px;background:radial-gradient(circle at 30% 30%,#99f6e4,#0ea5a0);opacity:.18;border-radius:50%}
+.tooth-big{width:150px;height:150px;margin:6px auto;border-radius:40px;background:linear-gradient(135deg,#f0fdfa,#ccfbf1);display:grid;place-items:center;border:3px solid #fff;box-shadow:var(--shadow)}
+.hero-cards{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.mini-card{background:var(--bg);border:1px solid var(--border);border-radius:16px;padding:12px;text-align:center}
+.mini-card strong{display:block;font-size:1.1rem}
+.mini-card small{color:var(--muted)}
+
+/* ============ SERVICES ============ */
+.services-grid{display:grid;gap:16px}
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--mint2)}
+.icon-circle{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:1.6rem;background:var(--mint);margin-bottom:12px}
+.card h3{font-size:1.12rem;margin-bottom:6px}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:12px}
+.price{display:inline-block;background:var(--bg);border:1px dashed var(--teal);color:var(--teal-dark);font-weight:800;padding:4px 12px;border-radius:100px;font-size:.85rem;margin-bottom:14px}
+.card-link{display:inline-flex;font-weight:800;color:var(--teal);gap:6px;font-size:.92rem}
+.card-link:hover{text-decoration:underline}
+
+/* ============ WHY / STATS ============ */
+.why{background:linear-gradient(135deg,#0f2a44,#134e5e 60%,#0ea5a0);color:#fff;border-radius:28px;margin:0 4%;padding:44px 22px}
+[dir="ltr"] .why{margin:0 4%}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:18px;padding:18px;text-align:center;backdrop-filter:blur(6px)}
+.stat strong{font-size:1.8rem;display:block}
+.stat span{font-size:.9rem;opacity:.9}
+.why .section-sub{color:#d6f5f1}
+
+/* ============ DOCTORS ============ */
+.doctors-grid{display:grid;gap:16px}
+.doc{text-align:center}
+.avatar{width:96px;height:96px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;font-weight:900;color:#fff;border:4px solid var(--mint2);box-shadow:var(--shadow)}
+.a1{background:linear-gradient(135deg,#0ea5a0,#0f766e)} .a2{background:linear-gradient(135deg,#38bdf8,#0e7490)} .a3{background:linear-gradient(135deg,#a78bfa,#6d28d9)}
+.doc small{color:var(--teal-dark);font-weight:800}
+.doc p{color:var(--muted);font-size:.9rem;margin:6px 0 12px}
+
+/* ============ BEFORE AFTER ============ */
+.ba-wrap{
+  position:relative;border-radius:22px;overflow:hidden;height:320px;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;user-select:none;touch-action:none;direction:ltr;background:#ddd;
+}
+.ba-side{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px}
+.ba-before{background:linear-gradient(135deg,#e7d8b8,#c9a86a);color:#5a451a}
+.ba-after{background:linear-gradient(135deg,#ffffff,#b8f0e8);color:#0b4f4a;overflow:hidden;border-inline-end:3px solid #fff}
+.ba-big{font-size:4.5rem;line-height:1}
+.ba-label{position:absolute;top:14px;padding:5px 14px;border-radius:100px;font-weight:800;font-size:.85rem;background:rgba(0,0,0,.55);color:#fff}
+.ba-before .ba-label{left:14px} .ba-after .ba-label{right:14px;background:var(--teal)}
+.ba-handle{position:absolute;top:0;bottom:0;width:4px;background:#fff;box-shadow:0 0 0 6px rgba(14,165,160,.25);cursor:ew-resize}
+.ba-knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;background:#fff;border-radius:50%;display:grid;place-items:center;font-weight:900;color:var(--teal-dark);box-shadow:var(--shadow);font-size:1.2rem}
+.ba-hint{text-align:center;color:var(--muted);font-size:.9rem;margin-top:10px}
+
+/* ============ REVIEWS ============ */
+.carousel{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow);border:1px solid var(--border);overflow:hidden;position:relative}
+.viewport{overflow:hidden;direction:ltr}
+.track{display:flex;transition:.45s ease}
+.slide{min-width:100%;padding:28px 22px;text-align:center;direction:rtl}
+[dir="ltr"] .slide{direction:ltr}
+.stars{color:#f59e0b;font-size:1.2rem;letter-spacing:2px}
+.slide p{margin:12px 0;color:#33475f;font-size:1.02rem}
+.slide strong{display:block} .slide small{color:var(--muted)}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;border:1px solid var(--border);background:#fff;font-size:1.2rem;box-shadow:var(--shadow)}
+.prev{left:10px} .next{right:10px}
+.dots{display:flex;gap:8px;justify-content:center;padding:0 0 18px}
+.dot-btn{width:10px;height:10px;border-radius:100px;border:0;background:#cbd5e1;transition:.3s}
+.dot-btn.active{width:28px;background:var(--teal)}
+
+/* ============ BOOKING ============ */
+.booking-box{background:#fff;border-radius:var(--radius-lg);box-shadow:var(--shadow-lg);border:1px solid var(--border);overflow:hidden;display:grid}
+.booking-info{background:linear-gradient(160deg,var(--teal),#0f766e);color:#fff;padding:28px 24px}
+.booking-info ul{list-style:none;margin-top:16px;display:grid;gap:10px}
+.booking-info li{background:rgba(255,255,255,.15);padding:10px 14px;border-radius:12px;font-size:.92rem}
+form{padding:26px 22px;display:grid;gap:14px}
+label{font-weight:800;font-size:.9rem;display:block;margin-bottom:6px}
+input,select,textarea{width:100%;border:2px solid var(--border);border-radius:14px;padding:12px 14px;font-family:inherit;font-size:1rem;background:#fbfefe;color:var(--navy)}
+input:focus,select:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 4px rgba(14,165,160,.12)}
+.error{color:#dc2626;font-size:.82rem;font-weight:700;display:none}
+.success{display:none;background:#ecfdf5;border:1px solid #6ee7b7;color:#065f46;padding:12px;border-radius:12px;font-weight:700}
+.form-note{font-size:.85rem;color:var(--muted);text-align:center}
+
+/* ============ FAQ ============ */
+.faq-item{background:#fff;border:1px solid var(--border);border-radius:16px;margin-bottom:12px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{width:100%;background:none;border:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 18px;font-weight:800;font-size:1rem;color:var(--navy);text-align:start}
+.faq-q span.icon{flex-shrink:0;width:32px;height:32px;border-radius:50%;background:var(--mint);display:grid;place-items:center;transition:.3s;font-size:1.2rem;color:var(--teal-dark)}
+.faq-item.open span.icon{transform:rotate(45deg);background:var(--teal);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:.35s ease;color:var(--muted);font-size:.95rem}
+.faq-a div{padding:0 18px 18px}
+
+/* ============ CONTACT ============ */
+.contact-grid{display:grid;gap:16px}
+.c-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
+.c-card h3{margin-bottom:8px}
+.hours-row{display:flex;justify-content:space-between;border-bottom:1px dashed var(--border);padding:8px 0;font-size:.94rem}
+.map-box{background:linear-gradient(180deg,#eef6f6,#d9efec);border:2px dashed var(--teal);border-radius:var(--radius);padding:28px 18px;text-align:center;color:var(--teal-dark)}
+.map-box .pin{font-size:2.4rem}
+
+/* ============ FOOTER & FLOAT ============ */
+footer{background:var(--navy);color:#cbd5e1;padding:40px 0 18px;margin-top:30px}
+.foot-grid{display:grid;gap:24px;margin-bottom:24px}
+footer h4{color:#fff;margin-bottom:10px}
+footer a{display:block;padding:4px 0;font-size:.92rem} footer a:hover{color:#5eead4}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:14px;text-align:center;font-size:.85rem;display:grid;gap:6px}
+.float-wa{
+  position:fixed;bottom:18px;inset-inline-end:18px;z-index:200;
+  width:60px;height:60px;border-radius:50%;display:grid;place-items:center;
+  background:#25d366;color:#fff;font-size:1.9rem;box-shadow:0 12px 30px rgba(37,211,102,.45);
+  transition:.25s;
+}
+.float-wa:hover{transform:scale(1.08)}
+
+/* ============ DESKTOP ============ */
+@media(min-width:768px){
+  .section-title{font-size:2.2rem}
+  .nav-desktop{display:flex}
+  .hamburger,.mobile-menu{display:none!important}
+  .hero-grid{grid-template-columns:1.1fr .9fr}
+  .hero h1{font-size:3rem}
+  .hero-btns{flex-direction:row}
+  .services-grid{grid-template-columns:repeat(3,1fr)}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .doctors-grid{grid-template-columns:repeat(3,1fr)}
+  .booking-box{grid-template-columns:.9fr 1.1fr}
+  .contact-grid{grid-template-columns:1fr 1fr 1.2fr}
+  .foot-grid{grid-template-columns:1.3fr 1fr 1fr 1fr}
+  section{padding:80px 0}
+}
+</style>
+</head>
+<body>
+
+<!-- ================= 1. STICKY HEADER ================= -->
+<header id="header">
+  <div class="container header-inner">
+    <a href="#home" class="logo" aria-label="Smile Care Home">
+      <span class="logo-icon">
+        <!-- simple tooth icon -->
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C7.2 2 4 5.6 4 10c0 2.9 1.4 4.4 2.4 6.9.6 1.6.9 5.1 2.6 5.1 2 0 1.3-4.2 3-4.2s1 4.2 3 4.2c1.7 0 2-3.5 2.6-5.1C18.6 14.4 20 12.9 20 10c0-4.4-3.2-8-8-8Z"/></svg>
+      </span>
+      <span><span data-i18n="logo">سمايل كير</span><small data-i18n="logo_sub">Smile Care Dental Clinic</small></span>
+    </a>
+    <nav class="nav-desktop">
+      <a href="#services" data-i18n="nav_services">خدماتنا</a>
+      <a href="#doctors" data-i18n="nav_doctors">أطباؤنا</a>
+      <a href="#reviews" data-i18n="nav_reviews">آراء المرضى</a>
+      <a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-btn" id="langBtn" aria-label="Switch language">EN</button>
+      <a href="#booking" class="btn btn-primary btn-sm" data-i18n="book_now">احجز الآن</a>
+      <button class="hamburger" id="menuBtn" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="container">
+      <a href="#services" data-i18n="nav_services">خدماتنا</a>
+      <a href="#why" data-i18n="nav_why">لماذا نحن</a>
+      <a href="#doctors" data-i18n="nav_doctors">أطباؤنا</a>
+      <a href="#reviews" data-i18n="nav_reviews">آراء المرضى</a>
+      <a href="#booking" data-i18n="book_now">احجز الآن</a>
+      <a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
+      <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ================= 2. HERO ================= -->
+<section class="hero" id="home" style="padding-top:36px">
+  <div class="container hero-grid">
+    <div class="reveal visible">
+      <span class="hero-badge"><span class="dot"></span><span data-i18n="hero_badge">عيادة موثوقة • تعقيم 100%</span></span>
+      <h1 data-i18n="hero_title">ابتسامة صحية تبدأ من هنا 😁</h1>
+      <p class="sub" data-i18n="hero_sub">رعاية أسنان لطيفة بدون ألم، بأحدث الأجهزة وأطباء خبراء لجميع أفراد العائلة.</p>
+      <div class="hero-btns">
+        <a href="#" id="heroWaBtn" class="btn btn-primary">💬 <span data-i18n="hero_wa">احجز عبر واتساب</span></a>
+        <a href="tel:+201000000000" id="heroCallBtn" class="btn btn-outline">📞 <span data-i18n="hero_call">اتصل بنا</span></a>
+      </div>
+      <div class="hero-trust">
+        <span data-i18n="trust1">⭐ 4.9 تقييم المرضى</span>
+        <span data-i18n="trust2">🛡️ بدون ألم</span>
+        <span data-i18n="trust3">👨‍👩‍👧 للعائلة</span>
+      </div>
+    </div>
+    <div class="hero-art reveal visible">
+      <div class="blob"></div>
+      <div class="tooth-big">
+        <svg width="90" height="90" viewBox="0 0 24 24" fill="#0ea5a0"><path d="M12 2C7.2 2 4 5.6 4 10c0 2.9 1.4 4.4 2.4 6.9.6 1.6.9 5.1 2.6 5.1 2 0 1.3-4.2 3-4.2s1 4.2 3 4.2c1.7 0 2-3.5 2.6-5.1C18.6 14.4 20 12.9 20 10c0-4.4-3.2-8-8-8Z"/><path d="M8.5 10.5c.8-.6 2.5-.6 3.5 0 1-1 2.7-1 3.5 0" stroke="#fff" stroke-width="1.2" fill="none" stroke-linecap="round"/></svg>
+      </div>
+      <h3 class="center" data-i18n="hero_card_t">عيادة نظيفة وهادئة</h3>
+      <p class="center" style="color:var(--muted);font-size:.9rem" data-i18n="hero_card_s">مواعيد مرنة • أسعار واضحة • متابعة بعد العلاج</p>
+      <div class="hero-cards">
+        <div class="mini-card"><strong>12+</strong><small data-i18n="mini1">سنة خبرة</small></div>
+        <div class="mini-card"><strong>8500+</strong><small data-i18n="mini2">مريض سعيد</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 3. SERVICES ================= -->
+<section id="services">
+  <div class="container">
+    <div class="center reveal"><span class="section-tag" data-i18n="services_tag">🦷 خدماتنا</span>
+      <h2 class="section-title" data-i18n="services_title">كل ما تحتاجه ابتسامتك</h2>
+      <p class="section-sub" data-i18n="services_sub">أسعار واضحة من البداية، بدون مفاجآت. اختر الخدمة واحجز مباشرة عبر واتساب.</p>
+    </div>
+    <div class="services-grid">
+      <div class="card reveal"><div class="icon-circle">🧼</div><h3 data-i18n="s1t">فحص وتنظيف</h3><p data-i18n="s1d">فحص شامل وإزالة الجير والتلميع لابتسامة صحية ومنعشة.</p><span class="price" data-i18n="s1p">يبدأ من 300 جنيه</span><br><a href="#booking" class="card-link book-service" data-service="Check-up and cleaning / فحص وتنظيف" data-i18n="book_service">احجز الخدمة ←</a></div>
+      <div class="card reveal"><div class="icon-circle">✨</div><h3 data-i18n="s2t">تبييض الأسنان</h3><p data-i18n="s2d">تبييض آمن بالليزر لنتائج واضحة من أول جلسة بدون حساسية.</p><span class="price" data-i18n="s2p">يبدأ من 1500 جنيه</span><br><a href="#booking" class="card-link book-service" data-service="Teeth whitening / تبييض" data-i18n="book_service">احجز الخدمة ←</a></div>
+      <div class="card reveal"><div class="icon-circle">😁</div><h3 data-i18n="s3t">تقويم الأسنان</h3><p data-i18n="s3d">تقويم معدني وشفاف للأطفال والكبار لابتسامة متناسقة.</p><span class="price" data-i18n="s3p">يبدأ من 8000 جنيه</span><br><a href="#booking" class="card-link book-service" data-service="Braces / تقويم" data-i18n="book_service">احجز الخدمة ←</a></div>
+      <div class="card reveal"><div class="icon-circle">🦷</div><h3 data-i18n="s4t">الحشوات</h3><p data-i18n="s4d">حشوات تجميلية بلون الأسنان بدون ألم وبجلسة واحدة.</p><span class="price" data-i18n="s4p">يبدأ من 500 جنيه</span><br><a href="#booking" class="card-link book-service" data-service="Fillings / حشوات" data-i18n="book_service">احجز الخدمة ←</a></div>
+      <div class="card reveal"><div class="icon-circle">🌱</div><h3 data-i18n="s5t">زراعة الأسنان</h3><p data-i18n="s5d">تعويض دائم للأسنان المفقودة بخامات ألمانية وضمان مكتوب.</p><span class="price" data-i18n="s5p">يبدأ من 9000 جنيه</span><br><a href="#booking" class="card-link book-service" data-service="Implants / زراعة" data-i18n="book_service">احجز الخدمة ←</a></div>
+      <div class="card reveal"><div class="icon-circle">🧒</div><h3 data-i18n="s6t">أسنان الأطفال</h3><p data-i18n="s6d">أجواء مرحة ولطيفة تجعل طفلك يحب زيارة طبيب الأسنان.</p><span class="price" data-i18n="s6p">يبدأ من 250 جنيه</span><br><a href="#booking" class="card-link book-service" data-service="Kids dentistry / أطفال" data-i18n="book_service">احجز الخدمة ←</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 4. WHY CHOOSE US ================= -->
+<section id="why" style="padding-top:0">
+  <div class="why reveal">
+    <div class="container center">
+      <h2 class="section-title" data-i18n="why_title">لماذا يثق بنا آلاف المرضى؟</h2>
+      <p class="section-sub" data-i18n="why_sub">نظافة، أمانة، واهتمام حقيقي بكل مريض.</p>
+      <div class="stats">
+        <div class="stat"><strong><span class="counter" data-target="12">0</span>+</strong><span data-i18n="st1">سنة خبرة</span></div>
+        <div class="stat"><strong><span class="counter" data-target="8500">0</span>+</strong><span data-i18n="st2">مريض سعيد</span></div>
+        <div class="stat"><strong><span class="counter" data-target="8">0</span></strong><span data-i18n="st3">أطباء متخصصون</span></div>
+        <div class="stat"><strong><span class="counter" data-target="100">0</span>%</strong><span data-i18n="st4">تعقيم وأمان</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 5. DOCTORS ================= -->
+<section id="doctors" style="padding-top:20px">
+  <div class="container">
+    <div class="center reveal"><span class="section-tag" data-i18n="doc_tag">👩‍⚕️ فريقنا</span>
+      <h2 class="section-title" data-i18n="doc_title">تعرف على أطبائنا</h2>
+      <p class="section-sub" data-i18n="doc_sub">نخبة من الأطباء المتخصصين في كل مجالات طب الأسنان.</p>
+    </div>
+    <div class="doctors-grid">
+      <div class="card doc reveal"><div class="avatar a1">أ س</div><h3 data-i18n="d1n">د. أحمد سمير</h3><small data-i18n="d1s">زراعة وتجميل الأسنان</small><p data-i18n="d1d">خبرة 12 سنة وأكثر من 2000 زرعة ناجحة.</p><a href="#booking" class="btn btn-outline btn-sm" data-i18n="book_with">احجز معه</a></div>
+      <div class="card doc reveal"><div class="avatar a2">م خ</div><h3 data-i18n="d2n">د. مريم خالد</h3><small data-i18n="d2s">تقويم الأسنان</small><p data-i18n="d2d">متخصصة في التقويم الشفاف للأطفال والكبار.</p><a href="#booking" class="btn btn-outline btn-sm" data-i18n="book_with">احجز معه</a></div>
+      <div class="card doc reveal"><div class="avatar a3">ي ع</div><h3 data-i18n="d3n">د. يوسف علي</h3><small data-i18n="d3s">طب أسنان الأطفال</small><p data-i18n="d3d">أسلوب لطيف ومرح يجعل الأطفال يحبون العلاج.</p><a href="#booking" class="btn btn-outline btn-sm" data-i18n="book_with">احجز معه</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 6. BEFORE / AFTER ================= -->
+<section id="results" style="background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="container">
+    <div class="center reveal"><span class="section-tag" data-i18n="ba_tag">📸 نتائج حقيقية</span>
+      <h2 class="section-title" data-i18n="ba_title">قبل وبعد: اسحب للمقارنة</h2>
+      <p class="section-sub" data-i18n="ba_sub">نتيجة تبييض وتنظيف فعلية في عيادتنا. جرّب تحريك المؤشر بنفسك.</p>
+    </div>
+    <div class="ba-wrap reveal" id="baSlider">
+      <div class="ba-side ba-before"><span class="ba-label" data-i18n="before">قبل</span><div class="ba-big">🦷</div><strong data-i18n="ba_b_t">اصفرار وجير</strong></div>
+      <div class="ba-side ba-after" id="baAfter" style="width:50%"><span class="ba-label" data-i18n="after">بعد</span><div class="ba-big">😁</div><strong data-i18n="ba_a_t">ابتسامة مشرقة</strong></div>
+      <div class="ba-handle" id="baHandle" style="left:50%"><div class="ba-knob">↔</div></div>
+    </div>
+    <p class="ba-hint" data-i18n="ba_hint">👆 اسحب يمين ويسار لرؤية الفرق</p>
+  </div>
+</section>
+
+<!-- ================= 7. REVIEWS ================= -->
+<section id="reviews">
+  <div class="container">
+    <div class="center reveal"><span class="section-tag" data-i18n="rev_tag">💬 آراء المرضى</span>
+      <h2 class="section-title" data-i18n="rev_title">ماذا يقول مرضانا؟</h2>
+    </div>
+    <div class="carousel reveal">
+      <div class="viewport"><div class="track" id="revTrack">
+        <div class="slide"><div class="stars">★★★★★</div><p data-i18n="r1t">"أفضل عيادة جربتها، بدون ألم نهائياً والدكتور شرح لي كل خطوة. التنظيف كان ممتاز."</p><strong data-i18n="r1n">سارة محمود</strong><small data-i18n="r1s">تنظيف وفحص</small></div>
+        <div class="slide"><div class="stars">★★★★★</div><p data-i18n="r2t">"عملت تبييض والنتيجة من أول جلسة فرقت جداً. المكان نظيف والاستقبال محترم."</p><strong data-i18n="r2n">محمد عبد الله</strong><small data-i18n="r2s">تبييض الأسنان</small></div>
+        <div class="slide"><div class="stars">★★★★★</div><p data-i18n="r3t">"ابني كان خايف جداً، لكن دكتور الأطفال خلاه يضحك وخلصنا الحشو بدون عياط."</p><strong data-i18n="r3n">أم عمر</strong><small data-i18n="r3s">أسنان الأطفال</small></div>
+        <div class="slide"><div class="stars">★★★★★</div><p data-i18n="r4t">"زرعت ضرسين والمتابعة كانت ممتازة على واتساب. أسعار واضحة وضمان مكتوب."</p><strong data-i18n="r4n">أ. خالد إبراهيم</strong><small data-i18n="r4s">زراعة الأسنان</small></div>
+      </div></div>
+      <button class="car-btn prev" id="revPrev" aria-label="Previous">‹</button>
+      <button class="car-btn next" id="revNext" aria-label="Next">›</button>
+      <div class="dots" id="revDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 8. BOOKING ================= -->
+<section id="booking" style="background:#fff;border-top:1px solid var(--border)">
+  <div class="container">
+    <div class="center reveal"><span class="section-tag" data-i18n="bk_tag">📅 احجز موعدك</span>
+      <h2 class="section-title" data-i18n="bk_title">احجز في أقل من دقيقة</h2>
+      <p class="section-sub" data-i18n="bk_sub">املأ البيانات وسيتم تحويلك لواتساب لتأكيد الحجز فوراً.</p>
+    </div>
+    <div class="booking-box reveal">
+      <div class="booking-info">
+        <h3 data-i18n="bk_info_t">ليه تحجز معانا؟</h3>
+        <ul>
+          <li data-i18n="bk_i1">✅ تأكيد فوري عبر واتساب</li>
+          <li data-i18n="bk_i2">✅ كشف مجاني عند الحجز أونلاين</li>
+          <li data-i18n="bk_i3">✅ مواعيد مسائية حتى 10 مساءً</li>
+          <li data-i18n="bk_i4">📞 للطوارئ: <a href="tel:+201000000000" style="color:#fff;font-weight:900;text-decoration:underline" dir="ltr">+20 100 000 0000</a></li>
+        </ul>
+      </div>
+      <form id="bookForm" novalidate>
+        <div><label for="fName" data-i18n="f_name">الاسم بالكامل *</label><input id="fName" data-i18n-ph="f_name_ph" placeholder="مثال: أحمد محمد"><span class="error" id="eName"></span></div>
+        <div><label for="fPhone" data-i18n="f_phone">رقم الهاتف *</label><input id="fPhone" type="tel" dir="ltr" placeholder="01xxxxxxxxx" style="text-align:left"><span class="error" id="ePhone"></span></div>
+        <div><label for="fService" data-i18n="f_service">اختر الخدمة *</label>
+          <select id="fService">
+            <option value="" data-i18n="f_choose">-- اختر الخدمة --</option>
+            <option value="Check-up and cleaning / فحص وتنظيف" data-i18n="s1t">فحص وتنظيف</option>
+            <option value="Teeth whitening / تبييض" data-i18n="s2t">تبييض الأسنان</option>
+            <option value="Braces / تقويم" data-i18n="s3t">تقويم الأسنان</option>
+            <option value="Fillings / حشوات" data-i18n="s4t">الحشوات</option>
+            <option value="Implants / زراعة" data-i18n="s5t">زراعة الأسنان</option>
+            <option value="Kids dentistry / أطفال" data-i18n="s6t">أسنان الأطفال</option>
+          </select><span class="error" id="eService"></span>
+        </div>
+        <div><label for="fDate" data-i18n="f_date">الموعد المفضل *</label><input id="fDate" type="date"><span class="error" id="eDate"></span></div>
+        <div class="success" id="formSuccess"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%">💬 <span data-i18n="f_submit">تأكيد الحجز عبر واتساب</span></button>
+        <p class="form-note" data-i18n="f_note">بالضغط على تأكيد سيتم فتح واتساب مع رسالة جاهزة ببياناتك.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 9. FAQ ================= -->
+<section id="faq">
+  <div class="container" style="max-width:760px">
+    <div class="center reveal"><span class="section-tag">❓ FAQ</span>
+      <h2 class="section-title" data-i18n="faq_title">الأسئلة الشائعة</h2>
+    </div>
+    <div class="reveal">
+      <div class="faq-item"><button class="faq-q"><span data-i18n="q1">هل العلاج مؤلم؟</span><span class="icon">+</span></button><div class="faq-a"><div data-i18n="a1">إطلاقاً. نستخدم أحدث تقنيات التخدير بدون ألم، ومعظم مرضانا يتفاجأون أنهم لم يشعروا بشيء.</div></div></div>
+      <div class="faq-item"><button class="faq-q"><span data-i18n="q2">ما هي مواعيد العمل؟</span><span class="icon">+</span></button><div class="faq-a"><div data-i18n="a2">من السبت للخميس من 10 صباحاً حتى 10 مساءً، والجمعة من 4 مساءً حتى 9 مساءً.</div></div></div>
+      <div class="faq-item"><button class="faq-q"><span data-i18n="q3">هل يوجد تعقيم آمن؟</span><span class="icon">+</span></button><div class="faq-a"><div data-i18n="a3">نعم، تعقيم 100% بأجهزة حديثة وأدوات معقمة مغلفة لكل مريض على حدة.</div></div></div>
+      <div class="faq-item"><button class="faq-q"><span data-i18n="q4">كم سعر الكشف؟</span><span class="icon">+</span></button><div class="faq-a"><div data-i18n="a4">الكشف مجاني عند الحجز أونلاين عبر الموقع أو واتساب، ويشمل خطة علاج مكتوبة بالأسعار.</div></div></div>
+      <div class="faq-item"><button class="faq-q"><span data-i18n="q5">هل تستقبلون الأطفال؟</span><span class="icon">+</span></button><div class="faq-a"><div data-i18n="a5">بالتأكيد! لدينا قسم خاص للأطفال بأجواء مرحة وبدون خوف، مع متابعة دورية مجانية.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 10. CONTACT ================= -->
+<section id="contact" style="background:#fff;border-top:1px solid var(--border)">
+  <div class="container">
+    <div class="center reveal"><span class="section-tag" data-i18n="ct_tag">📍 تواصل معنا</span>
+      <h2 class="section-title" data-i18n="ct_title">العنوان ومواعيد العمل</h2>
+    </div>
+    <div class="contact-grid reveal">
+      <div class="c-card"><h3 data-i18n="ct_a_t">🏠 العنوان</h3><p data-i18n="ct_a">12 شارع التحرير، الدقي، الجيزة<br>الدور الثاني، شقة 5</p><a href="https://maps.google.com/?q=Dokki+Giza+Egypt" target="_blank" rel="noopener" class="btn btn-outline btn-sm" style="margin-top:10px" data-i18n="ct_map_btn">الاتجاهات عبر الخرائط</a></div>
+      <div class="c-card"><h3 data-i18n="ct_p_t">📞 الهاتف</h3><p><a href="tel:+201000000000" dir="ltr" style="font-weight:900;color:var(--teal-dark)">+20 100 000 0000</a><br><a href="#" id="contactWa" style="font-weight:700;color:var(--teal)">💬 <span data-i18n="hero_wa">احجز عبر واتساب</span></a></p><p style="color:var(--muted);font-size:.9rem" data-i18n="ct_p_s">متاحون للرد من 10 صباحاً لـ 10 مساءً</p></div>
+      <div class="c-card"><h3 data-i18n="ct_h_t">🕘 مواعيد العمل</h3><div class="hours-row"><span data-i18n="h1">السبت - الخميس</span><strong>10ص - 10م</strong></div><div class="hours-row"><span data-i18n="h2">الجمعة</span><strong>4م - 9م</strong></div><a href="#booking" class="btn btn-primary btn-sm" style="margin-top:12px;width:100%" data-i18n="book_now">احجز الآن</a></div>
+    </div>
+    <div class="map-box reveal" style="margin-top:16px">
+      <div class="pin">📍</div><h3>Smile Care Dental Clinic</h3>
+      <p data-i18n="map_s">الدقي، الجيزة - بجوار محطة المترو</p>
+      <a href="https://maps.google.com/?q=Dokki+Giza+Egypt" target="_blank" rel="noopener" class="btn btn-primary btn-sm" style="margin-top:10px">🗺️ Google Maps</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ================= 11. FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div><h4>🦷 Smile Care</h4><p style="font-size:.92rem" data-i18n="ft_d">عيادة عائلية لطب وتجميل الأسنان. رعاية لطيفة، أسعار واضحة، وابتسامة تستحقها.</p></div>
+      <div><h4 data-i18n="ft_l">روابط سريعة</h4><a href="#services" data-i18n="nav_services">خدماتنا</a><a href="#doctors" data-i18n="nav_doctors">أطباؤنا</a><a href="#booking" data-i18n="book_now">احجز الآن</a><a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a></div>
+      <div><h4 data-i18n="ft_s">خدماتنا</h4><a href="#services" data-i18n="s1t">فحص وتنظيف</a><a href="#services" data-i18n="s2t">تبييض الأسنان</a><a href="#services" data-i18n="s5t">زراعة الأسنان</a><a href="#services" data-i18n="s6t">أسنان الأطفال</a></div>
+      <div><h4 data-i18n="nav_contact">تواصل معنا</h4><a href="tel:+201000000000" dir="ltr">+20 100 000 0000</a><a href="https://maps.google.com/?q=Dokki+Giza+Egypt" target="_blank" rel="noopener" data-i18n="ct_a">12 شارع التحرير، الدقي، الجيزة</a><a href="#home">↑ <span data-i18n="ft_top">العودة للأعلى</span></a></div>
+    </div>
+    <div class="foot-bottom"><span>© <span id="year">2026</span> Smile Care Dental Clinic - <span data-i18n="ft_r">جميع الحقوق محفوظة (نسخة تجريبية)</span></span></div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="#" class="float-wa" id="floatWa" aria-label="WhatsApp">💬</a>
+
+<script>
+/* =========================================================
+   ★ EASY SETTINGS - CHANGE HERE ONLY ★
+   ضع رقم العيادة هنا (بكود الدولة بدون +)
+========================================================= */
+const CLINIC_PHONE = "201000000000"; // <-- CHANGE PHONE NUMBER HERE
+const CLINIC_NAME = "Smile Care Dental Clinic";
+
+/* ---------- Translations ---------- */
+const T = {
+ar:{
+ logo:"سمايل كير",logo_sub:"Smile Care Dental Clinic",book_now:"احجز الآن",
+ nav_services:"خدماتنا",nav_why:"لماذا نحن",nav_doctors:"أطباؤنا",nav_reviews:"آراء المرضى",nav_faq:"الأسئلة الشائعة",nav_contact:"تواصل معنا",
+ hero_badge:"عيادة موثوقة • تعقيم 100%",hero_title:"ابتسامة صحية تبدأ من هنا 😁",
+ hero_sub:"رعاية أسنان لطيفة بدون ألم، بأحدث الأجهزة وأطباء خبراء لجميع أفراد العائلة.",
+ hero_wa:"احجز عبر واتساب",hero_call:"اتصل بنا",trust1:"⭐ 4.9 تقييم المرضى",trust2:"🛡️ بدون ألم",trust3:"👨‍👩‍👧 للعائلة",
+ hero_card_t:"عيادة نظيفة وهادئة",hero_card_s:"مواعيد مرنة • أسعار واضحة • متابعة بعد العلاج",mini1:"سنة خبرة",mini2:"مريض سعيد",
+ services_tag:"🦷 خدماتنا",services_title:"كل ما تحتاجه ابتسامتك",services_sub:"أسعار واضحة من البداية، بدون مفاجآت. اختر الخدمة واحجز مباشرة عبر واتساب.",book_service:"احجز الخدمة ←",
+ s1t:"فحص وتنظيف",s1d:"فحص شامل وإزالة الجير والتلميع لابتسامة صحية ومنعشة.",s1p:"يبدأ من 300 جنيه",
+ s2t:"تبييض الأسنان",s2d:"تبييض آمن بالليزر لنتائج واضحة من أول جلسة بدون حساسية.",s2p:"يبدأ من 1500 جنيه",
+ s3t:"تقويم الأسنان",s3d:"تقويم معدني وشفاف للأطفال والكبار لابتسامة متناسقة.",s3p:"يبدأ من 8000 جنيه",
+ s4t:"الحشوات",s4d:"حشوات تجميلية بلون الأسنان بدون ألم وبجلسة واحدة.",s4p:"يبدأ من 500 جنيه",
+ s5t:"زراعة الأسنان",s5d:"تعويض دائم للأسنان المفقودة بخامات ألمانية وضمان مكتوب.",s5p:"يبدأ من 9000 جنيه",
+ s6t:"أسنان الأطفال",s6d:"أجواء مرحة ولطيفة تجعل طفلك يحب زيارة طبيب الأسنان.",s6p:"يبدأ من 250 جنيه",
+ why_title:"لماذا يثق بنا آلاف المرضى؟",why_sub:"نظافة، أمانة، واهتمام حقيقي بكل مريض.",st1:"سنة خبرة",st2:"مريض سعيد",st3:"أطباء متخصصون",st4:"تعقيم وأمان",
+ doc_tag:"👩‍⚕️ فريقنا",doc_title:"تعرف على أطبائنا",doc_sub:"نخبة من الأطباء المتخصصين في كل مجالات طب الأسنان.",
+ d1n:"د. أحمد سمير",d1s:"زراعة وتجميل الأسنان",d1d:"خبرة 12 سنة وأكثر من 2000 زرعة ناجحة.",
+ d2n:"د. مريم خالد",d2s:"تقويم الأسنان",d2d:"متخصصة في التقويم الشفاف للأطفال والكبار.",
+ d3n:"د. يوسف علي",d3s:"طب أسنان الأطفال",d3d:"أسلوب لطيف ومرح يجعل الأطفال يحبون العلاج.",book_with:"احجز معه",
+ ba_tag:"📸 نتائج حقيقية",ba_title:"قبل وبعد: اسحب للمقارنة",ba_sub:"نتيجة تبييض وتنظيف فعلية في عيادتنا. جرّب تحريك المؤشر بنفسك.",before:"قبل",after:"بعد",ba_b_t:"اصفرار وجير",ba_a_t:"ابتسامة مشرقة",ba_hint:"👆 اسحب يمين ويسار لرؤية الفرق",
+ rev_tag:"💬 آراء المرضى",rev_title:"ماذا يقول مرضانا؟",
+ r1t:"\"أفضل عيادة جربتها، بدون ألم نهائياً والدكتور شرح لي كل خطوة. التنظيف كان ممتاز.\"",r1n:"سارة محمود",r1s:"تنظيف وفحص",
+ r2t:"\"عملت تبييض والنتيجة من أول جلسة فرقت جداً. المكان نظيف والاستقبال محترم.\"",r2n:"محمد عبد الله",r2s:"تبييض الأسنان",
+ r3t:"\"ابني كان خايف جداً، لكن دكتور الأطفال خلاه يضحك وخلصنا الحشو بدون عياط.\"",r3n:"أم عمر",r3s:"أسنان الأطفال",
+ r4t:"\"زرعت ضرسين والمتابعة كانت ممتازة على واتساب. أسعار واضحة وضمان مكتوب.\"",r4n:"أ. خالد إبراهيم",r4s:"زراعة الأسنان",
+ bk_tag:"📅 احجز موعدك",bk_title:"احجز في أقل من دقيقة",bk_sub:"املأ البيانات وسيتم تحويلك لواتساب لتأكيد الحجز فوراً.",
+ bk_info_t:"ليه تحجز معانا؟",bk_i1:"✅ تأكيد فوري عبر واتساب",bk_i2:"✅ كشف مجاني عند الحجز أونلاين",bk_i3:"✅ مواعيد مسائية حتى 10 مساءً",
+ f_name:"الاسم بالكامل *",f_name_ph:"مثال: أحمد محمد",f_phone:"رقم الهاتف *",f_service:"اختر الخدمة *",f_choose:"-- اختر الخدمة --",f_date:"الموعد المفضل *",f_submit:"تأكيد الحجز عبر واتساب",f_note:"بالضغط على تأكيد سيتم فتح واتساب مع رسالة جاهزة ببياناتك.",
+ faq_title:"الأسئلة الشائعة",q1:"هل العلاج مؤلم؟",a1:"إطلاقاً. نستخدم أحدث تقنيات التخدير بدون ألم، ومعظم مرضانا يتفاجأون أنهم لم يشعروا بشيء.",q2:"ما هي مواعيد العمل؟",a2:"من السبت للخميس من 10 صباحاً حتى 10 مساءً، والجمعة من 4 مساءً حتى 9 مساءً.",q3:"هل يوجد تعقيم آمن؟",a3:"نعم، تعقيم 100% بأجهزة حديثة وأدوات معقمة مغلفة لكل مريض على حدة.",q4:"كم سعر الكشف؟",a4:"الكشف مجاني عند الحجز أونلاين عبر الموقع أو واتساب، ويشمل خطة علاج مكتوبة بالأسعار.",q5:"هل تستقبلون الأطفال؟",a5:"بالتأكيد! لدينا قسم خاص للأطفال بأجواء مرحة وبدون خوف، مع متابعة دورية مجانية.",
+ ct_tag:"📍 تواصل معنا",ct_title:"العنوان ومواعيد العمل",ct_a_t:"🏠 العنوان",ct_a:"12 شارع التحرير، الدقي، الجيزة - الدور الثاني، شقة 5",ct_map_btn:"الاتجاهات عبر الخرائط",ct_p_t:"📞 الهاتف",ct_p_s:"متاحون للرد من 10 صباحاً لـ 10 مساءً",ct_h_t:"🕘 مواعيد العمل",h1:"السبت - الخميس",h2:"الجمعة",map_s:"الدقي، الجيزة - بجوار محطة المترو",
+ ft_d:"عيادة عائلية لطب وتجميل الأسنان. رعاية لطيفة، أسعار واضحة، وابتسامة تستحقها.",ft_l:"روابط سريعة",ft_s:"خدماتنا",ft_r:"جميع الحقوق محفوظة (نسخة تجريبية)",ft_top:"العودة للأعلى"
+},
+en:{
+ logo:"Smile Care",logo_sub:"Smile Care Dental Clinic",book_now:"Book Now",
+ nav_services:"Services",nav_why:"Why Us",nav_doctors:"Doctors",nav_reviews:"Reviews",nav_faq:"FAQ",nav_contact:"Contact",
+ hero_badge:"Trusted clinic • 100% sterilization",hero_title:"A healthy smile starts here 😁",
+ hero_sub:"Gentle, pain-free dental care with modern equipment and expert doctors for the whole family.",
+ hero_wa:"Book via WhatsApp",hero_call:"Call Us",trust1:"⭐ 4.9 Patient rating",trust2:"🛡️ Pain-free",trust3:"👨‍👩‍👧 Family friendly",
+ hero_card_t:"Clean & calm clinic",hero_card_s:"Flexible hours • Clear prices • After-care follow-up",mini1:"Years experience",mini2:"Happy patients",
+ services_tag:"🦷 Our services",services_title:"Everything your smile needs",services_sub:"Clear prices from the start, no surprises. Choose a service and book directly via WhatsApp.",book_service:"Book this service →",
+ s1t:"Check-up & Cleaning",s1d:"Full check-up, scaling and polishing for a fresh healthy smile.",s1p:"From 300 EGP",
+ s2t:"Teeth Whitening",s2d:"Safe laser whitening with visible results from the first session.",s2p:"From 1500 EGP",
+ s3t:"Braces",s3d:"Metal and clear braces for kids and adults for a perfect smile.",s3p:"From 8000 EGP",
+ s4t:"Fillings",s4d:"Tooth-colored pain-free fillings in a single visit.",s4p:"From 500 EGP",
+ s5t:"Implants",s5d:"Permanent replacement with German materials and written warranty.",s5p:"From 9000 EGP",
+ s6t:"Kids Dentistry",s6d:"Fun, gentle atmosphere that makes kids love the dentist.",s6p:"From 250 EGP",
+ why_title:"Why thousands trust us?",why_sub:"Cleanliness, honesty and real care for every patient.",st1:"Years experience",st2:"Happy patients",st3:"Specialist doctors",st4:"Sterilization & safety",
+ doc_tag:"👩‍⚕️ Our team",doc_title:"Meet our doctors",doc_sub:"A team of specialists in all fields of dentistry.",
+ d1n:"Dr. Ahmed Samir",d1s:"Implants & Cosmetics",d1d:"12 years experience, 2000+ successful implants.",
+ d2n:"Dr. Mariam Khaled",d2s:"Orthodontics",d2d:"Specialist in clear braces for kids and adults.",
+ d3n:"Dr. Youssef Ali",d3s:"Pediatric Dentistry",d3d:"Gentle fun style kids love.",book_with:"Book with him",
+ ba_tag:"📸 Real results",ba_title:"Before & After: drag to compare",ba_sub:"Real whitening & cleaning result at our clinic. Try moving the handle yourself.",before:"Before",after:"After",ba_b_t:"Stains & tartar",ba_a_t:"Bright smile",ba_hint:"👆 Drag left & right to see the difference",
+ rev_tag:"💬 Patient reviews",rev_title:"What our patients say?",
+ r1t:"\"Best clinic I tried, totally pain-free and the doctor explained every step. Great cleaning.\"",r1n:"Sara Mahmoud",r1s:"Cleaning & check-up",
+ r2t:"\"Whitening made a huge difference from the first session. Clean place, respectful staff.\"",r2n:"Mohamed Abdallah",r2s:"Teeth whitening",
+ r3t:"\"My son was very scared, but the kids doctor made him laugh and we finished pain-free.\"",r3n:"Om Omar",r3s:"Kids dentistry",
+ r4t:"\"I got two implants with excellent WhatsApp follow-up. Clear prices and warranty.\"",r4n:"Mr. Khaled Ibrahim",r4s:"Dental implants",
+ bk_tag:"📅 Book your visit",bk_title:"Book in less than a minute",bk_sub:"Fill the form and you'll be redirected to WhatsApp to confirm instantly.",
+ bk_info_t:"Why book with us?",bk_i1:"✅ Instant WhatsApp confirmation",bk_i2:"✅ Free check-up for online booking",bk_i3:"✅ Evening hours till 10 PM",
+ f_name:"Full name *",f_name_ph:"e.g. Ahmed Mohamed",f_phone:"Phone number *",f_service:"Choose service *",f_choose:"-- Choose service --",f_date:"Preferred date *",f_submit:"Confirm via WhatsApp",f_note:"Clicking confirm will open WhatsApp with a ready message.",
+ faq_title:"Frequently asked questions",q1:"Is treatment painful?",a1:"Not at all. We use the latest pain-free anesthesia, most patients are surprised they felt nothing.",q2:"What are working hours?",a2:"Sat-Thu 10 AM to 10 PM, Friday 4 PM to 9 PM.",q3:"Is sterilization safe?",a3:"Yes, 100% sterilization with modern devices and sealed tools for each patient.",q4:"How much is check-up?",a4:"Free when you book online via website or WhatsApp, includes a written plan with prices.",q5:"Do you treat kids?",a5:"Absolutely! Special kids section with fun atmosphere and free follow-up.",
+ ct_tag:"📍 Contact us",ct_title:"Address & working hours",ct_a_t:"🏠 Address",ct_a:"12 Tahrir St, Dokki, Giza - 2nd floor, Apt 5",ct_map_btn:"Get directions",ct_p_t:"📞 Phone",ct_p_s:"Available 10 AM to 10 PM",ct_h_t:"🕘 Working hours",h1:"Sat - Thu",h2:"Friday",map_s:"Dokki, Giza - near metro station",
+ ft_d:"Family clinic for general and cosmetic dentistry. Gentle care, clear prices, and the smile you deserve.",ft_l:"Quick links",ft_s:"Our services",ft_r:"All rights reserved (demo version)",ft_top:"Back to top"
+}};
+let lang = localStorage.getItem('smile_lang') || 'ar';
+
+/* ---------- Helpers ---------- */
+const $ = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+function waLink(msg){ return `https://wa.me/${CLINIC_PHONE}?text=${encodeURIComponent(msg)}`; }
+
+/* ---------- Language switch ---------- */
+function applyLang(l){
+  lang = l; localStorage.setItem('smile_lang', l);
+  document.documentElement.lang = l;
+  document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+  document.title = l==='ar' ? 'عيادة سمايل كير لطب الأسنان | Smile Care' : 'Smile Care Dental Clinic';
+  $$('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(T[l][k]) el.textContent=T[l][k]; });
+  $$('[data-i18n-ph]').forEach(el=>{ const k=el.getAttribute('data-i18n-ph'); if(T[l][k]) el.placeholder=T[l][k]; });
+  $('#langBtn').textContent = l==='ar' ? 'EN' : 'عربي';
+  // update whatsapp buttons
+  const hello = l==='ar' ? `مرحباً ${CLINIC_NAME}، أريد حجز موعد للكشف` : `Hello ${CLINIC_NAME}, I want to book an appointment`;
+  $('#heroWaBtn').href = waLink(hello);
+  $('#floatWa').href = waLink(hello);
+  $('#contactWa').href = waLink(hello);
+  $('#heroCallBtn').href = `tel:+${CLINIC_PHONE}`;
+}
+$('#langBtn').addEventListener('click', ()=> applyLang(lang==='ar'?'en':'ar'));
+
+/* ---------- Header & mobile menu ---------- */
+const menuBtn=$('#menuBtn'), mobileMenu=$('#mobileMenu');
+menuBtn.addEventListener('click',()=> mobileMenu.classList.toggle('open'));
+$$('#mobileMenu a').forEach(a=>a.addEventListener('click',()=>mobileMenu.classList.remove('open')));
+window.addEventListener('scroll',()=> $('#header').classList.toggle('scrolled',window.scrollY>10));
+$('#year').textContent = new Date().getFullYear();
+
+/* ---------- Scroll reveal ---------- */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}}),{threshold:.12});
+$$('.reveal').forEach(el=>io.observe(el));
+
+/* ---------- Counters ---------- */
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+ if(!e.isIntersecting) return; cio.unobserve(e.target);
+ const el=e.target, target=+el.dataset.target; let cur=0; const step=target/70;
+ (function tick(){ cur+=step; if(cur>=target){el.textContent=target.toLocaleString('en-US');} else {el.textContent=Math.floor(cur).toLocaleString('en-US'); requestAnimationFrame(tick);} })();
+}),{threshold:.5});
+$$('.counter').forEach(el=>cio.observe(el));
+
+/* ---------- Before / After slider ---------- */
+(function(){
+ const wrap=$('#baSlider'), after=$('#baAfter'), handle=$('#baHandle');
+ let drag=false;
+ function setPos(clientX){
+  const r=wrap.getBoundingClientRect(); let p=((clientX-r.left)/r.width)*100;
+  p=Math.max(5,Math.min(95,p));
+  after.style.width=p+'%'; handle.style.left=p+'%';
+ }
+ wrap.addEventListener('pointerdown',e=>{drag=true;wrap.setPointerCapture(e.pointerId);setPos(e.clientX);});
+ wrap.addEventListener('pointermove',e=>{if(drag) setPos(e.clientX);});
+ wrap.addEventListener('pointerup',()=>drag=false);
+ wrap.addEventListener('pointercancel',()=>drag=false);
+})();
+
+/* ---------- Reviews carousel ---------- */
+(function(){
+ const track=$('#revTrack'), dotsBox=$('#revDots'); let i=0; const n=4;
+ for(let k=0;k<n;k++){ const b=document.createElement('button'); b.className='dot-btn'+(k===0?' active':''); b.setAttribute('aria-label','Review '+(k+1)); b.addEventListener('click',()=>{i=k;update();}); dotsBox.appendChild(b); }
+ function update(){ track.style.transform=`translateX(-${i*100}%)`; $$('.dot-btn').forEach((d,k)=>d.classList.toggle('active',k===i)); }
+ $('#revNext').addEventListener('click',()=>{i=(i+1)%n;update();});
+ $('#revPrev').addEventListener('click',()=>{i=(i-1+n)%n;update();});
+ let sx=0; track.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});
+ track.addEventListener('touchend',e=>{ const dx=e.changedTouches[0].clientX-sx; if(dx<-40)i=(i+1)%n; if(dx>40)i=(i-1+n)%n; update(); },{passive:true});
+ setInterval(()=>{i=(i+1)%n;update();},6000);
+})();
+
+/* ---------- Service preselect ---------- */
+$$('.book-service').forEach(a=>a.addEventListener('click',()=>{
+ const v=a.getAttribute('data-service'); const sel=$('#fService');
+ [...sel.options].forEach(o=>{ if(o.value===v) sel.value=v; });
+}));
+
+/* ---------- Booking form -> WhatsApp ---------- */
+$('#fDate').min = new Date().toISOString().split('T')[0];
+function showErr(id,msg){ const e=$(id); e.textContent=msg; e.style.display=msg?'block':'none'; }
+$('#bookForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=$('#fName').value.trim(), phone=$('#fPhone').value.trim(), service=$('#fService').value, date=$('#fDate').value;
+ let ok=true; const ar = lang==='ar';
+ showErr('#eName','');showErr('#ePhone','');showErr('#eService','');showErr('#eDate','');$('#formSuccess').style.display='none';
+ if(name.length<2){showErr('#eName', ar?'من فضلك أدخل الاسم':'Please enter your name');ok=false;}
+ if(!/^[0-9+\s]{8,15}$/.test(phone)){showErr('#ePhone', ar?'أدخل رقم هاتف صحيح':'Enter a valid phone number');ok=false;}
+ if(!service){showErr('#eService', ar?'اختر الخدمة':'Please choose a service');ok=false;}
+ if(!date){showErr('#eDate', ar?'اختر التاريخ':'Please choose a date');ok=false;}
+ else if(date < $('#fDate').min){showErr('#eDate', ar?'التاريخ قديم، اختر تاريخاً قادماً':'Choose a future date');ok=false;}
+ if(!ok) return;
+ const msg = ar
+  ? `مرحباً ${CLINIC_NAME} 🦷%0aأنا: ${name}%0aالهاتف: ${phone}%0aالخدمة: ${service}%0aالموعد المفضل: ${date}%0aأريد تأكيد الحجز، شكراً`
+  : `Hello ${CLINIC_NAME} 🦷%0aName: ${name}%0aPhone: ${phone}%0aService: ${service}%0aPreferred date: ${date}%0aPlease confirm my booking, thanks`;
+ // build clean message (decode %0a handling)
+ const text = ar
+  ? `مرحباً ${CLINIC_NAME} 🦷\nأنا: ${name}\nالهاتف: ${phone}\nالخدمة: ${service}\nالموعد المفضل: ${date}\nأريد تأكيد الحجز، شكراً`
+  : `Hello ${CLINIC_NAME} 🦷\nName: ${name}\nPhone: ${phone}\nService: ${service}\nPreferred date: ${date}\nPlease confirm my booking, thanks`;
+ const s=$('#formSuccess'); s.textContent = ar ? '✅ تم تجهيز رسالتك! جاري فتح واتساب...' : '✅ Your message is ready! Opening WhatsApp...'; s.style.display='block';
+ setTimeout(()=> window.open(waLink(text),'_blank'),600);
+});
+
+/* ---------- FAQ accordion ---------- */
+$$('.faq-item').forEach(item=>{
+ const btn=item.querySelector('.faq-q'), body=item.querySelector('.faq-a');
+ btn.addEventListener('click',()=>{
+  const open=item.classList.contains('open');
+  $$('.faq-item').forEach(o=>{o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight=null;});
+  if(!open){item.classList.add('open');body.style.maxHeight=body.scrollHeight+'px';}
+ });
+});
+
+/* ---------- Init ---------- */
+applyLang(lang);
+</script>
+</body>
+</html>
